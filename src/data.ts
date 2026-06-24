@@ -1,0 +1,192 @@
+export type Property = {
+  id: number;
+  title: string;
+  price: string;
+  priceValue: number; // in NPR
+  location: string;
+  city: string;
+  type: "house" | "apartment" | "land" | "commercial";
+  purpose: "sale" | "rent";
+  beds: number;
+  baths: number;
+  area: string;
+  image: string;
+  verified: boolean;
+  keywords: string;
+};
+
+export const PROPERTIES: Property[] = [
+  {
+    id: 1,
+    title: "Luxury Family House",
+    price: "NPR 2.85 Cr",
+    priceValue: 28500000,
+    location: "Birtamod, Jhapa",
+    city: "jhapa",
+    type: "house",
+    purpose: "sale",
+    beds: 4,
+    baths: 3,
+    area: "2,450 sq.ft",
+    image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "birtamod jhapa family house parking sale",
+  },
+  {
+    id: 2,
+    title: "Premium 3BHK Apartment",
+    price: "NPR 1.90 Cr",
+    priceValue: 19000000,
+    location: "Budhanilkantha, Kathmandu",
+    city: "kathmandu",
+    type: "apartment",
+    purpose: "sale",
+    beds: 3,
+    baths: 2,
+    area: "1,550 sq.ft",
+    image: "https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "kathmandu budhanilkantha apartment 3bhk sale",
+  },
+  {
+    id: 3,
+    title: "Residential Land Plot",
+    price: "NPR 1.50 Cr",
+    priceValue: 15000000,
+    location: "Lekhnath, Pokhara",
+    city: "pokhara",
+    type: "land",
+    purpose: "sale",
+    beds: 0,
+    baths: 0,
+    area: "8 Aana",
+    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "pokhara lekhnath land sale road access",
+  },
+  {
+    id: 4,
+    title: "Commercial Office Space",
+    price: "NPR 2.5L/mo",
+    priceValue: 250000,
+    location: "Pulchowk, Lalitpur",
+    city: "lalitpur",
+    type: "commercial",
+    purpose: "rent",
+    beds: 0,
+    baths: 2,
+    area: "1,900 sq.ft",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "lalitpur pulchowk commercial office rent showroom",
+  },
+  {
+    id: 5,
+    title: "Furnished Rental House",
+    price: "NPR 85K/mo",
+    priceValue: 85000,
+    location: "Bharatpur, Chitwan",
+    city: "chitwan",
+    type: "house",
+    purpose: "rent",
+    beds: 3,
+    baths: 2,
+    area: "1,800 sq.ft",
+    image: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "bharatpur chitwan furnished house rent family",
+  },
+  {
+    id: 6,
+    title: "Modern 2BHK Apartment",
+    price: "NPR 1.25 Cr",
+    priceValue: 12500000,
+    location: "Damak, Jhapa",
+    city: "jhapa",
+    type: "apartment",
+    purpose: "sale",
+    beds: 2,
+    baths: 2,
+    area: "1,180 sq.ft",
+    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "damak jhapa apartment 2bhk sale",
+  },
+  {
+    id: 7,
+    title: "Lake View Villa",
+    price: "NPR 4.50 Cr",
+    priceValue: 45000000,
+    location: "Lakeside, Pokhara",
+    city: "pokhara",
+    type: "house",
+    purpose: "sale",
+    beds: 5,
+    baths: 4,
+    area: "3,800 sq.ft",
+    image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "pokhara lakeside villa view sale",
+  },
+  {
+    id: 8,
+    title: "Retail Shop on Main Road",
+    price: "NPR 1.2L/mo",
+    priceValue: 120000,
+    location: "New Baneshwor, Kathmandu",
+    city: "kathmandu",
+    type: "commercial",
+    purpose: "rent",
+    beds: 0,
+    baths: 1,
+    area: "650 sq.ft",
+    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1200&auto=format&fit=crop",
+    verified: true,
+    keywords: "kathmandu baneshwor shop retail rent commercial",
+  },
+  {
+    id: 9,
+    title: "Premium Plot in Khumaltar",
+    price: "NPR 95L",
+    priceValue: 9500000,
+    location: "Khumaltar, Lalitpur",
+    city: "lalitpur",
+    type: "land",
+    purpose: "sale",
+    beds: 0,
+    baths: 0,
+    area: "6 Aana",
+    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1200&auto=format&fit=crop&sat=-10",
+    verified: true,
+    keywords: "lalitpur khumaltar land plot sale",
+  },
+];
+
+export const CITIES = [
+  { name: "Jhapa", count: 154, emoji: "🌿" },
+  { name: "Kathmandu", count: 420, emoji: "🏛️" },
+  { name: "Pokhara", count: 138, emoji: "🏔️" },
+  { name: "Lalitpur", count: 117, emoji: "🛕" },
+  { name: "Chitwan", count: 96, emoji: "🐘" },
+];
+
+export const TESTIMONIALS = [
+  {
+    name: "Ramesh Karki",
+    role: "Property Buyer, Jhapa",
+    initial: "R",
+    text: "The clean layout and local pricing style in lakh and crore feels perfect for Nepal. Buyers can search faster and trust the listings more.",
+  },
+  {
+    name: "Sita Adhikari",
+    role: "Agent, Kathmandu",
+    initial: "S",
+    text: "The EMI calculator and featured cards make the site look premium. It feels much more modern than many local property websites.",
+  },
+  {
+    name: "Aayush Rai",
+    role: "Seller, Pokhara",
+    initial: "A",
+    text: "Mobile experience is very smooth. The call and WhatsApp buttons are useful because many Nepali customers prefer direct contact.",
+  },
+];
